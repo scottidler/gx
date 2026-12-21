@@ -9,7 +9,7 @@ tasks:
   lint:
     help: "Run whitespace linting"
     bash: |
-      whitespace -r
+      whitespace -r --check
 
   # Credential-free boundary guard for the `local` crate (Track B0, Phase 2).
   local-boundary:
